@@ -1,0 +1,11 @@
+Dataset,Rows,Columns,Missing Values,Duplicates
+Online Retail,541909,8,136534,5268
+olist_customers,99441,5,0,0
+olist_geolocation,1000163,5,0,261831
+olist_order_items,112650,7,0,0
+olist_order_payments,103886,5,0,0
+olist_order_reviews,99224,7,145903,0
+olist_orders,99441,8,4908,0
+olist_products,32951,9,2448,0
+olist_sellers,3095,4,0,0
+product_category_name_translation,71,2,0,0
